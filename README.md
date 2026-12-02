@@ -2,7 +2,7 @@
 
 A personal portfolio landing page that introduces who I am, what I'm learning, and how to reach me.
 
-**Live site:** https://github.com/jethro-obajuluwa/landing-page.git
+**Live site:** https://jethro-obajuluwa.github.io/landing-page
 
 ## About this project
 
