@@ -1,0 +1,78 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: darkslategray;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: navy;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+nav ul {
+  list-style-type: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover,
+nav a:focus-visible {
+  color: lightblue;
+}
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+section {
+  margin-bottom: 40px;
+  padding: 20px;
+}
+h2 {
+  color: navy;
+  margin-bottom: 10px;
+}
+.list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.list li {
+  background-color: lightblue;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: navy;
+}
+#contact .list a {
+  color: navy;
+  text-decoration: none;
+  font-weight: bold;
+}
+#contact .list li:hover,
+#contact .list li:focus-within {
+  background-color: navy;
+}
+#contact .list li:hover a,
+#contact .list li:focus-within a {
+  color: white;
+}
+footer {
+  background-color: navy;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
